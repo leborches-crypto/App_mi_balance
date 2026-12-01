@@ -1,0 +1,11 @@
+{
+  "name": "Mi Balance",
+  "short_name": "Mi Balance",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f5f1",
+  "theme_color": "#142c28",
+  "lang": "es",
+  "description": "Seguimiento personal de nutrición, entrenamiento y composición corporal",
+  "icons": []
+}
