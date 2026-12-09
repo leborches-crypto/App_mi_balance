@@ -6,6 +6,11 @@
 - Para instalar como PWA en Android y habilitar el modo offline, publicá la carpeta en un hosting HTTPS (por ejemplo GitHub Pages) y abrí la URL en Chrome. Elegí "Agregar a pantalla principal" o "Instalar aplicación".
 - El service worker requiere HTTPS o localhost. Al abrir el HTML como archivo local, el registro, almacenamiento y exportación funcionan, pero no la instalación PWA/offline cache.
 
+## Cambios v10.4
+- Al armar una rutina, los ejercicios se agrupan en pestañas desplegables por grupo muscular (Abdomen, Brazos, Core, Cuerpo completo, Espalda, Glúteos y cadera, Hombros, Movilidad, Pecho, Piernas). Los ejercicios sin grupo muscular van a "Grupo muscular no informado". Si el grupo muscular no coincide con ninguno de esos, se crea un grupo con el primer término que escribiste.
+- Cada grupo muestra cuántos ejercicios tiene y cuántos elegiste, y se abre solo si ya hay ejercicios elegidos (por ejemplo, al editar una rutina).
+- Cada ejercicio muestra su nivel (si la descripción empieza con "Nivel inicial/intermedio/avanzado") y su grupo muscular completo.
+
 ## Correcciones v10.3
 - La fecha de hoy usa la hora local del dispositivo (antes usaba UTC y, después de las 21 h en Argentina, registraba en el día siguiente).
 - Editar una comida carga también ingredientes, receta y fecha, funciona desde Inicio y tiene botón para cancelar.
