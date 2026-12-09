@@ -6,6 +6,23 @@
 - Para instalar como PWA en Android y habilitar el modo offline, publicá la carpeta en un hosting HTTPS (por ejemplo GitHub Pages) y abrí la URL en Chrome. Elegí "Agregar a pantalla principal" o "Instalar aplicación".
 - El service worker requiere HTTPS o localhost. Al abrir el HTML como archivo local, el registro, almacenamiento y exportación funcionan, pero no la instalación PWA/offline cache.
 
+## Correcciones v10.3
+- La fecha de hoy usa la hora local del dispositivo (antes usaba UTC y, después de las 21 h en Argentina, registraba en el día siguiente).
+- Editar una comida carga también ingredientes, receta y fecha, funciona desde Inicio y tiene botón para cancelar.
+- Se pueden eliminar comidas, entrenamientos y mediciones.
+- Al elegir una receta se completan sus valores nutricionales. Los ingredientes ya no son obligatorios al registrar una comida.
+- Los valores cargados a mano quedan protegidos: el análisis de ChatGPT pregunta antes de sobrescribirlos, y los valores faltantes ya no se convierten en 0.
+- La restauración de copias valida el archivo y descarga un respaldo previo de tus datos actuales.
+- Si los datos guardados no se pueden leer, se conserva una copia en vez de pisarlos.
+- El gráfico de peso muestra las últimas 8 mediciones por fecha y ajusta la escala al rango real.
+- Una medición con fecha anterior ya no cambia el peso de referencia del perfil.
+- Se escapan más campos antes de mostrarlos para evitar HTML inyectado desde archivos importados.
+- Se agregaron íconos para poder instalar la app y se actualizó el nombre de caché.
+
+## Cambios de interfaz v10.2
+- Se corrigió la actualización de la PWA: cambia el nombre de caché y el service worker toma la versión publicada de `index.html` antes de recurrir a la copia offline.
+- La activación elimina cachés anteriores de Mi Balance y toma control de las pestañas abiertas.
+
 ## Cambios de interfaz v10.1
 - En Recetas, Ingredientes, Ejercicios y Rutinas, el formulario de alta queda dentro de un desplegable al comienzo de la sección.
 - Cada elemento de biblioteca se muestra en una lista compacta con un botón de ojo para desplegar toda su información.
@@ -65,3 +82,9 @@ En Entrenamiento > Entrenamiento, el selector de rutina incluye ahora **Ocasiona
 - Recetas incluyen ingredientes; rutinas incluyen ejercicios para preservar vínculos.
 - La importación incremental conserva registros históricos y pide confirmación antes de actualizar coincidencias.
 - Se mantiene `mibalance-db` en localStorage.
+
+
+## Instalación v10.2 (actualización desde una versión anterior)
+- Reemplazá en la raíz del repositorio los tres archivos: `index.html`, `sw.js` y `manifest.webmanifest`.
+- No borres el almacenamiento del sitio ni los datos de Chrome: la biblioteca sigue guardada en `localStorage` bajo `mibalance-db`.
+- Después de publicar, cerrá completamente la PWA y abrí la URL de GitHub Pages en Chrome. Recargá una vez y luego volvé a abrir la aplicación instalada.
