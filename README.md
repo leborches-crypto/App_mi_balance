@@ -6,6 +6,12 @@
 - Para instalar como PWA en Android y habilitar el modo offline, publicá la carpeta en un hosting HTTPS (por ejemplo GitHub Pages) y abrí la URL en Chrome. Elegí "Agregar a pantalla principal" o "Instalar aplicación".
 - El service worker requiere HTTPS o localhost. Al abrir el HTML como archivo local, el registro, almacenamiento y exportación funcionan, pero no la instalación PWA/offline cache.
 
+## Cambios v10.5
+- Al armar una receta, los ingredientes de la biblioteca se eligen desde pestañas desplegables por tipo de alimento (Carnes, Verduras, Frutas, etc.). Tocás un ingrediente y se suma a la receta con su unidad habitual; los ya sumados aparecen marcados con ✓ y se abren sus tipos. Sigue existiendo "+ Escribir otro ingrediente" para los que no están en la biblioteca.
+- Una receta nueva ya no empieza con una fila de ingrediente vacía.
+- La lista de Ingredientes de la biblioteca se muestra agrupada por tipo, en pestañas desplegables con la cantidad de ingredientes de cada una. El buscador filtra dentro de los tipos y abre los que tienen coincidencias.
+- Los tipos se ordenan alfabéticamente, con "Otros" y "Sin tipo" al final.
+
 ## Cambios v10.4
 - Al armar una rutina, los ejercicios se agrupan en pestañas desplegables por grupo muscular (Abdomen, Brazos, Core, Cuerpo completo, Espalda, Glúteos y cadera, Hombros, Movilidad, Pecho, Piernas). Los ejercicios sin grupo muscular van a "Grupo muscular no informado". Si el grupo muscular no coincide con ninguno de esos, se crea un grupo con el primer término que escribiste.
 - Cada grupo muestra cuántos ejercicios tiene y cuántos elegiste, y se abre solo si ya hay ejercicios elegidos (por ejemplo, al editar una rutina).
