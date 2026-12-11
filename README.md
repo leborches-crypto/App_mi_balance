@@ -6,6 +6,12 @@
 - Para instalar como PWA en Android y habilitar el modo offline, publicá la carpeta en un hosting HTTPS (por ejemplo GitHub Pages) y abrí la URL en Chrome. Elegí "Agregar a pantalla principal" o "Instalar aplicación".
 - El service worker requiere HTTPS o localhost. Al abrir el HTML como archivo local, el registro, almacenamiento y exportación funcionan, pero no la instalación PWA/offline cache.
 
+## Cambios v10.6
+- En Alimentación se pueden sumar **varias recetas en una misma comida** (por ejemplo Mbeju + Huevo revuelto). Cada receta se elige con un buscador, tiene su cantidad de porciones y se puede quitar. La comida suma las calorías y los macros de todas, junta los ingredientes (escalados por porción) y arma el nombre con "+". Todo se puede seguir editando a mano; si una receta no tiene valores nutricionales, avisa y no la suma.
+- Al editar una comida, las recetas elegidas se recuperan y se pueden cambiar. Las comidas viejas con una sola receta siguen funcionando.
+- En la pestaña Recetas hay un buscador que filtra por nombre, tipo o ingrediente (ignora mayúsculas y tildes).
+- En Entrenamiento → Ocasional, los ejercicios se muestran en pestañas desplegables por grupo muscular, igual que al armar una rutina. La lista de "ejercicio suelto" también está agrupada por grupo muscular.
+
 ## Cambios v10.5
 - Al armar una receta, los ingredientes de la biblioteca se eligen desde pestañas desplegables por tipo de alimento (Carnes, Verduras, Frutas, etc.). Tocás un ingrediente y se suma a la receta con su unidad habitual; los ya sumados aparecen marcados con ✓ y se abren sus tipos. Sigue existiendo "+ Escribir otro ingrediente" para los que no están en la biblioteca.
 - Una receta nueva ya no empieza con una fila de ingrediente vacía.
